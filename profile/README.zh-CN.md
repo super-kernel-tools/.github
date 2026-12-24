@@ -15,7 +15,7 @@
 
 ## 文档
 
-[入门指南](https://github.com/super-kernel/.github/blob/main/docs/guides/getting-started.zh-CN.md)讲解如何安装 SKERNEL，并用它创建、运行、构建和打包项目。
+[入门指南](https://github.com/super-kernel/.github/blob/main/docs/zh-CN/guides/getting-started.md)讲解如何安装 SKERNEL，并用它创建、运行、构建和打包项目。
 
 ## 许可证
 

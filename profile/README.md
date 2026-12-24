@@ -15,7 +15,7 @@ The tools of [SuperKernel](https://github.com/super-kernel), a component-oriente
 
 ## Documentation
 
-The [getting-started guide](https://github.com/super-kernel/.github/blob/main/docs/guides/getting-started.md) installs SKERNEL and creates, runs, builds, and packages a project with it.
+The [getting-started guide](https://github.com/super-kernel/.github/blob/main/docs/en/guides/getting-started.md) installs SKERNEL and creates, runs, builds, and packages a project with it.
 
 ## License
 

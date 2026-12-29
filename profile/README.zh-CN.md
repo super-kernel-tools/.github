@@ -12,7 +12,7 @@
 | --- | --- |
 | [skernel](https://github.com/super-kernel-tools/skernel) | SuperKernel 应用的命令行项目工具，用于创建、运行、构建和打包项目。以独立的二进制文件通过 [GitHub Releases](https://github.com/super-kernel-tools/skernel/releases) 发布，支持 Linux 和 macOS，不需要 PHP。 |
 | [parts](https://github.com/super-kernel-tools/parts) | 预构建的 PHP 零件，SKERNEL 用它们链接出托管 PHP，有了它们就不必在你的机器上构建 PHP。通过 [GitHub Releases](https://github.com/super-kernel-tools/parts/releases) 发布，支持 Linux 和 macOS。 |
-| [runtimes](https://github.com/super-kernel-tools/runtimes) | SKERNEL 1.0.0-rc.18 及更早版本下载使用的预构建 PHP 运行时，有了它就不必在你的机器上构建 PHP。通过 [GitHub Releases](https://github.com/super-kernel-tools/runtimes/releases) 发布，支持 Linux 和 macOS。 |
+| [runtimes](https://github.com/super-kernel-tools/runtimes) | 已归档。面向 Linux 和 macOS 的预构建 PHP 运行时，它的 [GitHub Releases](https://github.com/super-kernel-tools/runtimes/releases) 仍供 SKERNEL 1.0.0-rc.18 及更早版本下载；SKERNEL 1.0.0-rc.19 及更高版本改用 parts 中的零件链接 PHP。 |
 
 ## 文档
 
